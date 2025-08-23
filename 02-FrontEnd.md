@@ -26,10 +26,10 @@ Responsabilidades de cada miembro del equipo.
 
 Asignaciones
 
- Juan Ignacio Alonso ---- Login de usuario: https://eleven1433.github.io/farmastock.github.io/login.html 
- Cesar Ramiro Ruggieri --- Index:https://eleven1433.github.io/farmastock.github.io/index.html 
- Nicolas Elias Calmucci -- https://eleven1433.github.io/farmastock.github.io/admin.html 
- Juan Ignacio Alonso / Juan Ignacio Alonso/ Cesar Ramiro Ruggieri ---  https://eleven1433.github.io/farmastock.github.io/usuario.html
+* Juan Ignacio Alonso ---- Login de usuario: https://eleven1433.github.io/farmastock.github.io/login.html 
+* Cesar Ramiro Ruggieri --- Index:https://eleven1433.github.io/farmastock.github.io/index.html 
+* Nicolas Elias Calmucci -- https://eleven1433.github.io/farmastock.github.io/admin.html 
+* Juan Ignacio Alonso / Juan Ignacio Alonso/ Cesar Ramiro Ruggieri ---  https://eleven1433.github.io/farmastock.github.io/usuario.html
 
 
 # Integrantes
