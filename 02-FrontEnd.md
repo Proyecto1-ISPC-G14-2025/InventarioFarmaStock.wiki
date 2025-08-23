@@ -14,7 +14,8 @@ Plan de menú
 
 * https://eleven1433.github.io/farmastock.github.io/admin.html 
 
-<img width="1559" height="52" alt="image" src="https://github.com/user-attachments/assets/6a2ad5a1-dbda-486a-9227-568dae7f7411" />
+<img width="1560" height="68" alt="image" src="https://github.com/user-attachments/assets/5d066b04-63be-444d-9a2e-ab7f20fa6fab" />
+
 
 * https://eleven1433.github.io/farmastock.github.io/usuario.html
 
@@ -31,6 +32,6 @@ Responsabilidades de cada miembro del equipo.
 
 * Cesar Ramiro Ruggieri - Usuario Github: subrami22 - Desarrollador
 
-* Ivo Konstantinow - Usuario Github: konstantinowivo - Desarrollador
+
 
 
