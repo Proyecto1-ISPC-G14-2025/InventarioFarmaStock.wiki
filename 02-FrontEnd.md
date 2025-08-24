@@ -1,5 +1,4 @@
-## Arbol del visual studio 
-
+## Estructura del proyecto
 **_Se plantea esta estructura del sitio temporal._**
 
 <img width="281" height="402" alt="image" src="https://github.com/user-attachments/assets/724b3605-5089-4e16-abba-bada659d6684" />
