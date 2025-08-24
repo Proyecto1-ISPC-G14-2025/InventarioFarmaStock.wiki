@@ -1,0 +1,1 @@
+[InventarioFarmaStock](https://github.com/Proyecto1-ISPC-G14-2025/InventarioFarmaStock)
