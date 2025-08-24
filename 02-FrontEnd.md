@@ -22,30 +22,30 @@ Plan de menú
 <img width="1553" height="74" alt="image" src="https://github.com/user-attachments/assets/ec50187e-a020-4120-8147-5a0fb1abdffb" />
 
 
-Responsabilidades de cada miembro del equipo.
+## Responsabilidades de cada miembro del equipo.
 
-Asignaciones
+**Asignaciones**
 
-* Juan Ignacio Alonso 
+* **Juan Ignacio Alonso **
   Login de usuario: https://eleven1433.github.io/farmastock.github.io/login.html 
 
-* Cesar Ramiro Ruggieri 
+* **Cesar Ramiro Ruggieri **
   Index:https://eleven1433.github.io/farmastock.github.io/index.html 
 
-* Nicolas Elias Calmucci 
+* **Nicolas Elias Calmucci **
   https://eleven1433.github.io/farmastock.github.io/admin.html 
 
-* Juan Ignacio Alonso /Nicolas Elias Calmucci/ Cesar Ramiro Ruggieri 
+* **Juan Ignacio Alonso /Nicolas Elias Calmucci/ Cesar Ramiro Ruggieri** 
   https://eleven1433.github.io/farmastock.github.io/usuario.html
 
 
 # Integrantes
 
-* Nicolas Elias Calmucci - Usuario Github: Eleven1433 / Scrum master - Desarrollador
+* Nicolas Elias Calmucci - Usuario Github: Eleven1433 
 
-* Juan Ignacio Alonso - Usuario Github: juanignacioalonso - Desarrollador
+* Juan Ignacio Alonso - Usuario Github: juanignacioalonso 
 
-* Cesar Ramiro Ruggieri - Usuario Github: subrami22 - Desarrollador
+* Cesar Ramiro Ruggieri - Usuario Github: subrami22 - 
 
 
 
