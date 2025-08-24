@@ -1,10 +1,12 @@
-Arbol del visual studio 
+## Arbol del visual studio 
 
-Se plantea esta estructura del sitio temporal.
+**_Se plantea esta estructura del sitio temporal._**
 
 <img width="281" height="402" alt="image" src="https://github.com/user-attachments/assets/724b3605-5089-4e16-abba-bada659d6684" />
 
-Plan de menú
+## Plan de menú
+Se plantearon las siguientes paginas que conformaran el sistema web:
+
 * https://eleven1433.github.io/farmastock.github.io/index.html 
 <img width="1357" height="79" alt="image" src="https://github.com/user-attachments/assets/c9f866d7-cf42-4cf5-a7fc-9faada2242ea" />
 
@@ -24,28 +26,21 @@ Plan de menú
 
 ## Responsabilidades de cada miembro del equipo.
 
-**Asignaciones**
+**Asignaciones para el desarrollo del sistema**
 
-* **Juan Ignacio Alonso **
+* Juan Ignacio Alonso
   Login de usuario: https://eleven1433.github.io/farmastock.github.io/login.html 
 
-* **Cesar Ramiro Ruggieri **
+* Cesar Ramiro Ruggieri 
   Index:https://eleven1433.github.io/farmastock.github.io/index.html 
 
-* **Nicolas Elias Calmucci **
+* Nicolas Elias Calmucci
   https://eleven1433.github.io/farmastock.github.io/admin.html 
 
-* **Juan Ignacio Alonso /Nicolas Elias Calmucci/ Cesar Ramiro Ruggieri** 
+* Juan Ignacio Alonso /Nicolas Elias Calmucci/ Cesar Ramiro Ruggieri 
   https://eleven1433.github.io/farmastock.github.io/usuario.html
 
 
-# Integrantes
-
-* Nicolas Elias Calmucci - Usuario Github: Eleven1433 
-
-* Juan Ignacio Alonso - Usuario Github: juanignacioalonso 
-
-* Cesar Ramiro Ruggieri - Usuario Github: subrami22 - 
 
 
 
