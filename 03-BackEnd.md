@@ -4,6 +4,11 @@
 
 ## Print de Pantalla del Sistema de Gestion de usuarios correspondiente al Sprint 1
 
+Estructura del aplicativo por consola
+
+<img width="158" height="197" alt="image" src="https://github.com/user-attachments/assets/486637e3-44dd-4983-8523-a263f5542e58" />
+
+
 Gestion de usuario 
 
 <img width="340" height="359" alt="image" src="https://github.com/user-attachments/assets/f2cf5f55-bbcd-48f1-9bb2-96471f41659a" />
