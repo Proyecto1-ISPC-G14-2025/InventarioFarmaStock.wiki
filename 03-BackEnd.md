@@ -12,3 +12,14 @@ Gestion de Administrador
 
 <img width="244" height="295" alt="image" src="https://github.com/user-attachments/assets/a33e01f0-8c05-4218-960a-551b515ed2a9" />
 
+Panel Administrador
+
+<img width="314" height="196" alt="image" src="https://github.com/user-attachments/assets/0784bad8-9af3-45be-a57d-aab454a30efc" />
+
+<img width="250" height="124" alt="image" src="https://github.com/user-attachments/assets/2ae3e1aa-3efa-442e-b90d-30e1960e298c" />
+
+<img width="329" height="303" alt="image" src="https://github.com/user-attachments/assets/324a44bb-2a6d-4f4a-b652-b1e9510b2b0e" />
+
+<img width="218" height="181" alt="image" src="https://github.com/user-attachments/assets/efb5d727-ae78-4caf-a64d-67da8d8bf2b6" />
+
+
