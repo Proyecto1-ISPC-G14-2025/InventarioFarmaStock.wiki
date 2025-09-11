@@ -2,7 +2,7 @@
 
 <img width="637" height="620" alt="modelodeclases inventario de farmacia" src="https://github.com/user-attachments/assets/7c72c1b5-d135-4402-af52-1c9ade58dfe7" />
 
-## Estructura del aplicativo por consola
+## Estructura del aplicativo por consola (Sprint 1)
 
 <img width="158" height="197" alt="image" src="https://github.com/user-attachments/assets/486637e3-44dd-4983-8523-a263f5542e58" />
 
