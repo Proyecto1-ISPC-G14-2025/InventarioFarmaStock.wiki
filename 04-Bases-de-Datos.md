@@ -6,7 +6,7 @@
 * Modelo Relacional
 <img width="680" height="780" alt="diagrama relacional" src="https://github.com/user-attachments/assets/4ada0965-fe9f-4598-86f3-7eb6556dca54" />
 
-## Base de datos utilizada para sistema por consola.
+## Base de datos utilizada para sistema por consola. (Sprint 1)
 
 * Base de datos del programa de Gestion de usuarios por consola (contraseñas codificadas en sha256) (Script de creacion mi_sistema_usuarios.sql)
 
