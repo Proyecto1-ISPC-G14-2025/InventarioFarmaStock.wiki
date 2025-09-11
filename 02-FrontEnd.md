@@ -39,7 +39,7 @@ Se plantearon las siguientes paginas que conformaran el sistema web:
 * Juan Ignacio Alonso /Nicolas Elias Calmucci/ Cesar Ramiro Ruggieri 
   https://eleven1433.github.io/farmastock.github.io/usuario.html
 
-## Print de pantallas del sitio web realizado
+## Print de pantallas del sitio web realizado (Sprint 1 )
 
 Inicio 
 <img width="931" height="242" alt="image" src="https://github.com/user-attachments/assets/e015be93-04e0-4dbb-9b87-f7d20701f568" />
