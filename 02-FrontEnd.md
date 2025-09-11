@@ -39,6 +39,35 @@ Se plantearon las siguientes paginas que conformaran el sistema web:
 * Juan Ignacio Alonso /Nicolas Elias Calmucci/ Cesar Ramiro Ruggieri 
   https://eleven1433.github.io/farmastock.github.io/usuario.html
 
+## Print de pantallas del sitio web realizado
+
+Inicio 
+<img width="931" height="242" alt="image" src="https://github.com/user-attachments/assets/e015be93-04e0-4dbb-9b87-f7d20701f568" />
+
+Farmastock sistema de gestion de inventarios 
+
+<img width="851" height="446" alt="image" src="https://github.com/user-attachments/assets/a2cba93b-9dc4-4020-bfd6-57ac288e232f" />
+
+Galeria de productos de Farmastock
+
+<img width="901" height="466" alt="image" src="https://github.com/user-attachments/assets/a7514d21-b8f6-4d14-ac83-7acec639c771" />
+
+Formulario de Contacto activado
+<img width="871" height="477" alt="image" src="https://github.com/user-attachments/assets/f008a5e8-4491-4c36-b1d4-54458583952c" />
+
+Seccion de login del sistema con dos roles definidos administrador e usuario (redirije a los panales de administrador e usuario)
+
+<img width="878" height="460" alt="image" src="https://github.com/user-attachments/assets/b42c72cc-a85f-4005-9c29-5b94b983169d" />
+
+Panel de administrador
+
+<img width="936" height="493" alt="image" src="https://github.com/user-attachments/assets/adb5ae2b-d373-4f91-9543-4657c5f6e3d6" />
+
+Panel de usuario 
+
+<img width="937" height="455" alt="image" src="https://github.com/user-attachments/assets/c60343bf-1c3a-4ea6-98bf-2f5e979da135" />
+
+
 
 
 
